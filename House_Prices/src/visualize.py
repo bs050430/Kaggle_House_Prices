@@ -51,6 +51,8 @@ Variable_Types = {'Nominal_Variables': Nominal_Variables,
 
 def train_initial_visualization(data, path):
 
+    os.makedirs(path, exist_ok=True)
+
     cols = 4
 
     for var_type, var_list in Variable_Types.items():

@@ -56,9 +56,6 @@ def train_initial_visualization(data, path):
     cols = 4
 
     for var_type, var_list in Variable_Types.items():
-        
-        save_dir = os.path.join(path, var_type)
-        os.makedirs(save_dir, exist_ok=True)
 
         n_vars = len(var_list)
         rows = math.ceil(n_vars / cols)
@@ -84,7 +81,7 @@ def train_initial_visualization(data, path):
             fig.delaxes(axes[j])
 
         plt.tight_layout()
-        plt.savefig(os.path.join(save_dir, f'all_{var_type}_dist.png'), dpi=150)
+        plt.savefig(os.path.join(path, f'all_{var_type}_dist.png'), dpi=150)
         plt.close()
 
 
